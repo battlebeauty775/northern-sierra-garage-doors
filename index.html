@@ -186,6 +186,19 @@
   </div>
 </section>
 
+<section>
+  <div class="wrap">
+    <h2>Recent work &amp; the truck you'll see</h2>
+    <p class="sub">New doors, fresh springs and quiet openers across the Truckee Meadows and Tahoe. When our truck pulls up, this is what it looks like.</p>
+    <div class="gallery-grid">
+      <figure><img src="img/truck-tahoe.jpg" alt="Northern Sierra Garage Doors service truck in front of a Lake Tahoe home"><figcaption>Our service truck — Lake Tahoe<span>White Silverado, fully stocked with springs, cables and openers.</span></figcaption></figure>
+      <figure><img src="img/door-modern-glass.jpg" alt="New modern glass garage door installed on a mountain home"><figcaption>New door installation<span>Modern glass and aluminum door on a mountain home.</span></figcaption></figure>
+      <figure><img src="img/spring-new.jpg" alt="Brand-new torsion spring system installed above a garage door"><figcaption>Spring replacement<span>A fresh torsion spring system, balanced and safety-checked.</span></figcaption></figure>
+      <figure><img src="img/opener-install.jpg" alt="New belt-drive garage door opener installed in a clean garage"><figcaption>Opener installation<span>Quiet belt-drive opener with LED light, installed and programmed.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <section class="faq">
   <div class="wrap">
     <h2>Questions, answered</h2>
@@ -202,15 +215,35 @@
 
 <section id="quote">
   <div class="wrap">
-    <h2>Get your free quote</h2>
-    <p class="sub">Send this and we'll call you back fast — usually the same day.</p>
+    <h2>Service intake — get your free quote</h2>
+    <p class="sub">Two minutes. The more you tell us here, the faster the technician arrives with the right parts. We'll call you back fast — usually the same day.</p>
     <form action="https://formsubmit.co/northernsierragaragedoors@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="New quote request — Northern Sierra Garage Doors">
+      <input type="hidden" name="_subject" value="New service intake — Northern Sierra Garage Doors">
       <input type="hidden" name="_next" value="https://northernsierragaragedoors.com/thanks.html">
       <input type="hidden" name="_captcha" value="true">
-      <div><label>Your name<input type="text" name="name" required autocomplete="name"></label></div>
-      <div><label>Your phone<input type="tel" name="phone" required autocomplete="tel"></label></div>
-      <div><label>What do you need?
+      <div><label>Your name *<input type="text" name="name" required autocomplete="name"></label></div>
+      <div><label>Your phone *<input type="tel" name="phone" required autocomplete="tel"></label></div>
+      <div><label>Email (optional)<input type="email" name="email" autocomplete="email"></label></div>
+      <div><label>Service address *<input type="text" name="address" required autocomplete="street-address" placeholder="Street address"></label></div>
+      <div><label>City *<input type="text" name="city" required autocomplete="address-level2" placeholder="Reno, Sparks, Carson City…"></label></div>
+      <div><label>Type of home *
+        <select name="home_type" required>
+          <option value="">Choose…</option>
+          <option>Single-story house</option>
+          <option>Two-story house</option>
+          <option>Condo</option>
+          <option>Townhouse</option>
+          <option>Other</option>
+        </select></label></div>
+      <div><label>Garage size
+        <select name="garage_size">
+          <option value="">Choose…</option>
+          <option>1-car garage</option>
+          <option>2-car garage</option>
+          <option>3+ car garage</option>
+          <option>Driveway gate only</option>
+        </select></label></div>
+      <div><label>What do you need? *
         <select name="service" required>
           <option value="">Choose a service…</option>
           <option>Broken spring</option>
@@ -222,8 +255,32 @@
           <option>Emergency — door won't open or close</option>
           <option>Something else</option>
         </select></label></div>
-      <div><label>Tell us more<textarea name="message" placeholder="e.g. Door won't open, car stuck inside, in Sparks"></textarea></label></div>
-      <button class="submit" type="submit">Request My Free Quote</button>
+      <div><label>Spring setup (if you know it)
+        <select name="spring_setup">
+          <option value="">Choose…</option>
+          <option>Single spring</option>
+          <option>Double spring</option>
+          <option>Not sure</option>
+        </select></label></div>
+      <div><label>Where is the door right now?
+        <select name="door_position">
+          <option value="">Choose…</option>
+          <option>Closed — won't open</option>
+          <option>Open — won't close</option>
+          <option>Stuck halfway</option>
+          <option>Crooked / off track</option>
+          <option>Moves fine — other problem</option>
+        </select></label></div>
+      <div><label>How urgent is it? *
+        <select name="urgency" required>
+          <option value="">Choose…</option>
+          <option>Emergency — need someone today</option>
+          <option>This week is fine</option>
+          <option>Just a quote for now</option>
+        </select></label></div>
+      <div><label>Best time to reach you<input type="text" name="best_time" placeholder="e.g. Weekday mornings, after 5pm"></label></div>
+      <div><label>Anything else the technician should know?<textarea name="message" placeholder="e.g. Loud bang this morning, car stuck inside, gate code 1234"></textarea></label></div>
+      <button class="submit" type="submit">Send My Intake — Free Quote</button>
     </form>
   </div>
 </section>
