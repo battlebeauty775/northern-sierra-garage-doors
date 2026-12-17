@@ -3,294 +3,221 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Garage Door Repair in Reno & Sparks | Northern Sierra Garage Doors</title>
-<meta name="description" content="Same-day garage door repair in Reno, Sparks and Northern Nevada. Broken springs, off-track doors, openers, new doors and gates. Work performed by local licensed partner companies. Call for a free quote.">
-<style>
-  :root{--ink:#16222e;--steel:#1f3a4d;--accent:#e8762c;--accent2:#ffb25e;--paper:#f7f5f1;--card:#ffffff;--muted:#5b6b78;--line:#e3ded4}
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:-apple-system,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
-  a{color:inherit}
-  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
-  /* Header */
-  header{background:var(--steel);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 2px 10px rgba(0,0,0,.18)}
-  .bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0}
-  .logo{font-weight:800;font-size:1.16rem;letter-spacing:.2px;line-height:1.15}
-  .logo span{display:block;font-size:.68rem;font-weight:600;letter-spacing:2.2px;color:var(--accent2);text-transform:uppercase}
-  .callbtn{background:var(--accent);color:#fff;text-decoration:none;font-weight:800;padding:11px 18px;border-radius:10px;white-space:nowrap;font-size:.98rem}
-  .callbtn:active{transform:scale(.98)}
-  /* Hero */
-  .hero{background:linear-gradient(160deg,rgba(36,69,92,.88) 0%,rgba(22,34,46,.93) 78%),url('img/tahoe-hero.jpg') center/cover no-repeat;color:#fff;padding:56px 0 48px}
-  .hero h1{font-size:2.25rem;line-height:1.14;font-weight:800;max-width:640px}
-  .hero h1 em{font-style:normal;color:var(--accent2)}
-  .hero p{margin:16px 0 26px;font-size:1.08rem;color:#d7e1e8;max-width:560px}
-  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
-  .btn{display:inline-block;text-decoration:none;font-weight:800;border-radius:12px;padding:15px 26px;font-size:1.05rem}
-  .btn-call{background:var(--accent);color:#fff}
-  .btn-quote{background:transparent;color:#fff;border:2px solid #ffffff55}
-  .trust{display:flex;gap:20px;flex-wrap:wrap;margin-top:30px;font-size:.9rem;color:#b9c9d4}
-  .trust b{color:#fff}
-  /* Sections */
-  section{padding:52px 0}
-  h2{font-size:1.6rem;font-weight:800;margin-bottom:8px}
-  .sub{color:var(--muted);margin-bottom:28px;max-width:640px}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-  .card .ic{font-size:1.5rem}
-  .card h3{font-size:1.05rem;margin:8px 0 6px}
-  .card p{font-size:.93rem;color:var(--muted)}
-  /* Prices */
-  .prices{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  table{width:100%;border-collapse:collapse;background:#fff}
-  th,td{text-align:left;padding:13px 14px;border-bottom:1px solid var(--line);font-size:.98rem}
-  th{background:var(--steel);color:#fff;font-size:.85rem;letter-spacing:1px;text-transform:uppercase}
-  td:last-child{font-weight:800;white-space:nowrap}
-  .note{font-size:.85rem;color:var(--muted);margin-top:12px}
-  /* Steps */
-  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-  .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-  .step .n{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;margin-bottom:10px}
-  .step h3{font-size:1.02rem;margin-bottom:6px}
-  .step p{font-size:.93rem;color:var(--muted)}
-  /* Areas */
-  .areas{background:var(--steel);color:#fff}
-  .areas .sub{color:#b9c9d4}
-  .chips{display:flex;flex-wrap:wrap;gap:9px}
-  .chip{border:1px solid #ffffff3d;border-radius:999px;padding:7px 15px;font-size:.92rem}
-  /* Form */
-  form{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;display:grid;gap:14px;max-width:640px}
-  label{font-size:.88rem;font-weight:700}
-  input,select,textarea{width:100%;margin-top:5px;padding:12px;border:1px solid #cfd6db;border-radius:10px;font-size:1rem;font-family:inherit}
-  textarea{min-height:90px;resize:vertical}
-  .submit{background:var(--accent);color:#fff;border:none;font-weight:800;padding:15px;border-radius:12px;font-size:1.05rem;cursor:pointer}
-  /* Meadows */
-  .meadows p.body{max-width:720px;color:var(--muted);margin-bottom:14px}
-  .meadows p.body b{color:var(--ink)}
-  /* FAQ */
-  .faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:10px;max-width:820px}
-  .faq summary{font-weight:800;cursor:pointer;font-size:1rem}
-  .faq details p{margin-top:8px;color:var(--muted);font-size:.94rem}
-  /* Reviews */
-  .reviews{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-  .gallery-grid figure{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-  .gallery-grid img{width:100%;height:220px;object-fit:cover;display:block}
-  .gallery-grid figcaption{padding:12px 16px;font-weight:700;font-size:.92rem}
-  .gallery-grid figcaption span{display:block;font-weight:400;color:var(--muted);font-size:.82rem;margin-top:2px}
-  .stars{color:var(--accent);font-size:1.05rem;letter-spacing:2px}
-  /* Footer */
-  footer{background:#101a23;color:#93a5b1;padding:36px 0 90px;font-size:.88rem}
-  footer .disc{max-width:760px}
-  footer b{color:#d7e1e8}
-  .sticky-call{position:fixed;left:0;right:0;bottom:0;background:var(--accent);color:#fff;text-align:center;font-weight:800;padding:15px;font-size:1.08rem;text-decoration:none;z-index:30;box-shadow:0 -3px 14px rgba(0,0,0,.2)}
-  @media(min-width:760px){.sticky-call{display:none}footer{padding-bottom:36px}.hero h1{font-size:2.7rem}}
-</style>
+<title>Garage Door Repair & Installation in Reno, Tahoe & Truckee Meadows | Northern Sierra Garage Doors</title>
+<meta name="description" content="Local Reno garage door repair and R-16+ insulated door installation for Reno, Sparks, Incline Village, Truckee, South Lake Tahoe, Washoe Valley and Carson City. Real neighbors answer the phone — not a national call center. 24/7 emergency service.">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{cream:'#FAF8F5',pine:'#234236',pineDark:'#1B332A',bark:'#3B2F2A',cedar:'#C07A3A',amberwarm:'#E3A857',sand:'#F1E9DE',linewarm:'#E8DFD3'},fontFamily:{sans:['system-ui','-apple-system','Segoe UI','Roboto','Helvetica','Arial','sans-serif']}}}};</script>
+<style>html{scroll-behavior:smooth} body{background:#FAF8F5}</style>
 </head>
-<body>
+<body class="text-bark font-sans antialiased pb-20 sm:pb-0">
 
-<header>
-  <div class="wrap bar">
-    <div class="logo"><span>Reno · Sparks · Tahoe</span>Northern Sierra Garage Doors</div>
-    <a class="callbtn" href="tel:+17752418208">📞 Call Now</a>
+<!-- 1. Sticky 24/7 Emergency Bar -->
+<div class="sticky top-0 z-50 bg-pineDark text-white shadow-md">
+  <div class="max-w-6xl mx-auto px-4 py-2.5 flex items-center justify-between gap-3">
+    <p class="text-sm sm:text-base font-bold">🚨 24/7 Emergency Garage Door Service</p>
+    <a href="tel:+17752418208" class="bg-cedar hover:bg-amberwarm hover:text-bark transition text-white font-extrabold rounded-full px-4 py-2 text-sm sm:text-base whitespace-nowrap">📞 (775) 241-8208</a>
+  </div>
+  <div class="bg-pine text-center text-xs sm:text-sm py-1.5 px-4 text-amberwarm font-semibold tracking-wide">NORTHERN SIERRA GARAGE DOORS &nbsp;·&nbsp; RENO · TAHOE · TRUCKEE MEADOWS</div>
+</div>
+
+<!-- 2. Hero + Lead Capture -->
+<header class="relative">
+  <img src="assets/images/golden-hour-doors/truckee-mountain-modern-door-dusk.jpg" alt="Truckee mountain-modern garage door at dusk with warm sconces - Northern Sierra Garage Doors" class="absolute inset-0 w-full h-full object-cover">
+  <div class="absolute inset-0 bg-gradient-to-b from-[#1B332A]/85 via-[#1B332A]/70 to-[#3B2F2A]/80"></div>
+  <div class="relative max-w-6xl mx-auto px-4 py-12 sm:py-20 grid gap-10 lg:grid-cols-2 items-center">
+    <div class="text-white">
+      <span class="inline-block bg-amberwarm text-bark font-extrabold text-xs sm:text-sm rounded-full px-4 py-2 tracking-wide">✓ ANSWERED RIGHT HERE IN RENO</span>
+      <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight mt-5">Garage doors built for Sierra winters. <span class="text-amberwarm">Service from your actual neighbors.</span></h1>
+      <p class="mt-4 text-base sm:text-lg text-white/90 max-w-xl">When you call, a real Reno local picks up — not a national call center. We know Washoe Zephyr winds, heavy Sierra snow loads, freeze-thaw cycles, and Tahoe winter power outages, because we live with them too.</p>
+      <div class="flex flex-wrap gap-3 mt-6 text-sm font-semibold">
+        <span class="bg-white/10 border border-white/25 rounded-full px-4 py-2">Same-day repair</span>
+        <span class="bg-white/10 border border-white/25 rounded-full px-4 py-2">R-16 to R-18+ insulated doors</span>
+        <span class="bg-white/10 border border-white/25 rounded-full px-4 py-2">Exact price approved before work starts</span>
+      </div>
+      <a href="tel:+17752418208" class="inline-block mt-7 bg-cedar text-white font-extrabold rounded-xl px-7 py-4 text-lg shadow-lg">Call (775) 241-8208</a>
+    </div>
+    <form action="https://formsubmit.co/northernsierragaragedoors@gmail.com" method="POST" class="bg-cream rounded-2xl shadow-2xl p-6 sm:p-7">
+      <input type="hidden" name="_subject" value="New lead — Northern Sierra Garage Doors website">
+      <input type="hidden" name="_next" value="https://northernsierragaragedoors.com/thanks.html">
+      <h2 class="text-2xl font-extrabold text-pine">Get help today</h2>
+      <p class="text-sm text-[#6B5D52] mt-1">Tell us what happened. A Reno local will call you back.</p>
+      <label class="block mt-4 text-sm font-bold">Name<input required name="name" type="text" autocomplete="name" class="mt-1 w-full rounded-xl border border-linewarm px-4 py-3 bg-white" placeholder="Your name"></label>
+      <label class="block mt-3 text-sm font-bold">Phone<input required name="phone" type="tel" autocomplete="tel" class="mt-1 w-full rounded-xl border border-linewarm px-4 py-3 bg-white" placeholder="(775) 000-0000"></label>
+      <label class="block mt-3 text-sm font-bold">City / Area
+        <select required name="city" class="mt-1 w-full rounded-xl border border-linewarm px-4 py-3 bg-white">
+          <option value="">Choose your area…</option><option>Reno</option><option>Sparks</option><option>Incline Village</option><option>Truckee</option><option>South Lake Tahoe</option><option>Washoe Valley</option><option>Carson City</option><option>Spanish Springs</option><option>Other Truckee Meadows</option>
+        </select></label>
+      <label class="block mt-3 text-sm font-bold">Service Needed
+        <select required name="service" class="mt-1 w-full rounded-xl border border-linewarm px-4 py-3 bg-white">
+          <option value="">Choose a service…</option><option>Broken spring / cable repair</option><option>Door off track / won’t open</option><option>Opener repair or replacement</option><option>New insulated door</option><option>Annual cold-weather tune-up</option><option>Other / not sure</option>
+        </select></label>
+      <button type="submit" class="w-full mt-5 bg-pine hover:bg-pineDark transition text-white font-extrabold rounded-xl py-4 text-lg">Request My Callback</button>
+      <p class="text-xs text-[#6B5D52] mt-3 text-center">Emergency? Call now — we answer 24/7, right here in Reno.</p>
+    </form>
   </div>
 </header>
 
-<div class="hero">
-  <div class="wrap">
-    <h1>Garage door broken? <em>We get it fixed — today.</em></h1>
-    <p>Same-day garage door repair across Reno, Sparks and Northern Nevada. One call and we match you with a local licensed garage door company that comes to you.</p>
-    <div class="cta">
-      <a class="btn btn-call" href="tel:+17752418208">📞 Call (775) 241-8208</a>
-      <a class="btn btn-quote" href="#quote">Get a Free Quote</a>
-    </div>
-    <div class="trust">
-      <div><b>Same-day</b> service</div>
-      <div><b>Licensed</b> local partners</div>
-      <div><b>Free</b> quotes</div>
-      <div><b>7 days</b> a week</div>
-    </div>
-  </div>
-</div>
-
-<section>
-  <div class="wrap">
-    <h2>What we fix</h2>
-    <p class="sub">Pick your problem — a local technician handles it at your home, and you sign the paperwork with them on site.</p>
-    <div class="grid">
-      <div class="card"><div class="ic">🌀</div><h3>Broken Spring Repair</h3><p>Snapped spring? Your door won't lift. Springs are replaced on the spot, most jobs done in under an hour.</p></div>
-      <div class="card"><div class="ic">🚪</div><h3>New Door Installation</h3><p>New garage doors supplied and installed — steel, insulated, carriage style and modern glass.</p></div>
-      <div class="card"><div class="ic">🛠️</div><h3>Door Off Track</h3><p>Door crooked, jammed or off its rollers? We get it back on track and running straight and quiet.</p></div>
-      <div class="card"><div class="ic">🎛️</div><h3>Opener Repair & Install</h3><p>Opener not responding, remote or keypad issues, or a brand-new quiet belt-drive opener installed.</p></div>
-      <div class="card"><div class="ic">🔗</div><h3>Cable Repair</h3><p>Frayed or snapped cables replaced and the door rebalanced so it lifts evenly and safely.</p></div>
-      <div class="card"><div class="ic">🏡</div><h3>Gate Repair</h3><p>Driveway gates that won't open, won't close, or drag — motors, hinges and tracks serviced.</p></div>
-      <div class="card"><div class="ic">🚨</div><h3>Emergency Service</h3><p>Door won't open or won't close? Car trapped inside? Call now — emergency service 7 days a week.</p></div>
-    </div>
+<!-- Local climate trust strip -->
+<section class="max-w-6xl mx-auto px-4 py-12">
+  <h2 class="text-3xl font-extrabold text-pine">Why doors fail here — and how we build for it</h2>
+  <p class="text-[#6B5D52] mt-2 max-w-3xl">Northern Nevada is hard on garage doors. Our installs and repairs are spec'd for this climate, not a catalog from somewhere warm.</p>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-7">
+    <div class="bg-sand rounded-2xl p-5"><h3 class="font-bold text-pine">Washoe Zephyr Winds</h3><p class="text-sm text-[#6B5D52] mt-1">Afternoon Zephyr gusts shake panels and strain openers. We reinforce and balance for wind load.</p></div>
+    <div class="bg-sand rounded-2xl p-5"><h3 class="font-bold text-pine">Heavy Sierra Snow Loads</h3><p class="text-sm text-[#6B5D52] mt-1">Snow packed against the door adds real weight. High-cycle springs and heavy seals handle it.</p></div>
+    <div class="bg-sand rounded-2xl p-5"><h3 class="font-bold text-pine">Freeze-Thaw Cycles</h3><p class="text-sm text-[#6B5D52] mt-1">Warm days, freezing nights. R-16+ polyurethane cores and tight weather seals stop the flex and drafts.</p></div>
+    <div class="bg-sand rounded-2xl p-5"><h3 class="font-bold text-pine">Tahoe Power Outages</h3><p class="text-sm text-[#6B5D52] mt-1">Battery-backup openers mean your door still opens when a winter storm takes the power out.</p></div>
   </div>
 </section>
 
-<section class="prices">
-  <div class="wrap">
-    <h2>Done right. Guaranteed. Options for every home.</h2>
-    <p class="sub">A spring itself is a few hundred dollars. What you're paying for is a trained technician standing next to a coil under enough tension to take a life — winding it safely, balancing your door, and guaranteeing the work. At your home, your technician lays out your options before any work starts: you pick the level, you approve the exact price, then the job gets done.</p>
-    <div class="grid">
-      <div class="card"><h3>Essential</h3><p>Quality standard parts, the repair done right, and the workmanship guaranteed. The solid fix, done today.</p></div>
-      <div class="card"><h3>Premium</h3><p>High-cycle springs rated to last two to three times longer, premium nylon rollers and heavy-duty cables, with an extended parts guarantee.</p></div>
-      <div class="card"><h3>Premium Plus</h3><p>Everything in Premium, plus smart opener options — Wi-Fi, camera, battery backup — and insulated premium doors on new installations, with priority scheduling.</p></div>
-    </div>
-    <p class="note">Your exact price is confirmed at your home before any work starts. No work approved, no work done — and the quote itself is free.</p>
-  </div>
-</section>
+<!-- 3. Cold-Climate Feature Grid -->
+<section class="bg-white border-y border-linewarm">
+  <div class="max-w-6xl mx-auto px-4 py-14">
+    <h2 class="text-3xl font-extrabold text-pine">Cold-climate hardware, standard</h2>
+    <p class="text-[#6B5D52] mt-2 max-w-3xl">Every new door and major repair uses cold-climate parts — shown here from our hardware library.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8"><article class="bg-white rounded-2xl overflow-hidden border border-[#E8DFD3] shadow-sm"><img src="assets/images/cold-climate-hardware/r16-polyurethane-insulation-core-closeup.jpg" alt="R-16 polyurethane insulation core close-up - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-40 object-cover"><div class="p-5"><h3 class="font-bold text-lg text-[#234236]">R-16 to R-18+ Insulation</h3><p class="text-sm text-[#6B5D52] mt-1">Polyurethane-core panels that hold heat through freeze-thaw cycles and cold Sierra nights.</p></div></article>
+<article class="bg-white rounded-2xl overflow-hidden border border-[#E8DFD3] shadow-sm"><img src="assets/images/cold-climate-hardware/25000-cycle-torsion-spring-closeup.jpg" alt="25,000+ cycle torsion spring close-up - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-40 object-cover"><div class="p-5"><h3 class="font-bold text-lg text-[#234236]">25,000+ Cycle Springs</h3><p class="text-sm text-[#6B5D52] mt-1">High-cycle torsion springs built for daily use — not the 10,000-cycle builder grade that snaps early.</p></div></article>
+<article class="bg-white rounded-2xl overflow-hidden border border-[#E8DFD3] shadow-sm"><img src="assets/images/cold-climate-hardware/aircraft-grade-garage-door-cable-closeup.jpg" alt="Aircraft-grade cable close-up - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-40 object-cover"><div class="p-5"><h3 class="font-bold text-lg text-[#234236]">Aircraft-Grade Cables</h3><p class="text-sm text-[#6B5D52] mt-1">Heavy galvanized cables matched to high-cycle springs for safe, balanced lifting.</p></div></article>
+<article class="bg-white rounded-2xl overflow-hidden border border-[#E8DFD3] shadow-sm"><img src="assets/images/cold-climate-hardware/heavy-duty-bottom-snow-seal-closeup.jpg" alt="Heavy-duty bottom snow seal close-up - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-40 object-cover"><div class="p-5"><h3 class="font-bold text-lg text-[#234236]">Heavy-Duty Snow Seals</h3><p class="text-sm text-[#6B5D52] mt-1">Thick bottom seals that keep snow, wind and dust out of the garage.</p></div></article>
+<article class="bg-white rounded-2xl overflow-hidden border border-[#E8DFD3] shadow-sm"><img src="assets/images/cold-climate-hardware/belt-drive-battery-backup-opener-closeup.jpg" alt="Belt-drive battery-backup opener close-up - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-40 object-cover"><div class="p-5"><h3 class="font-bold text-lg text-[#234236]">Battery-Backup Openers</h3><p class="text-sm text-[#6B5D52] mt-1">Belt-drive smart Wi-Fi openers that still work during Tahoe winter power outages.</p></div></article>
+<article class="bg-white rounded-2xl overflow-hidden border border-[#E8DFD3] shadow-sm"><img src="assets/images/cold-climate-hardware/nylon-rollers-heavy-duty-hinges-closeup.jpg" alt="Nylon rollers and heavy-duty hinges - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-40 object-cover"><div class="p-5"><h3 class="font-bold text-lg text-[#234236]">Wind-Load Reinforcement</h3><p class="text-sm text-[#6B5D52] mt-1">Reinforced struts, heavy-duty hinges and quiet nylon rollers — built for Washoe Zephyr winds that rattle lesser doors loose.</p></div></article></div>
 
-<section>
-  <div class="wrap">
-    <h2>How it works</h2>
-    <p class="sub">Three steps between you and a working door.</p>
-    <div class="steps">
-      <div class="step"><span class="n">1</span><h3>Call or send the form</h3><p>Tell us what's wrong with the door. It takes two minutes.</p></div>
-      <div class="step"><span class="n">2</span><h3>We match you locally</h3><p>We send a vetted, licensed garage door company in your area — the same day whenever possible.</p></div>
-      <div class="step"><span class="n">3</span><h3>They fix it, you sign with them</h3><p>Their technician does the work at your home and fills out the paperwork with you on site.</p></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-5">
+      <figure class="bg-cream rounded-2xl overflow-hidden border border-[#E8DFD3]"><img src="assets/images/cold-climate-hardware/insulated-garage-door-panel-layers.jpg" alt="Insulated panel layers detail - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-36 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold">Steel–polyurethane–steel panel layers</figcaption></figure>
+      <figure class="bg-cream rounded-2xl overflow-hidden border border-[#E8DFD3]"><img src="assets/images/cold-climate-hardware/high-cycle-spring-vs-standard-spring.jpg" alt="High-cycle vs standard spring comparison - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-36 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold">High-cycle vs. standard springs</figcaption></figure>
+      <figure class="bg-cream rounded-2xl overflow-hidden border border-[#E8DFD3]"><img src="assets/images/cold-climate-hardware/garage-door-weather-seal-winter-closeup.jpg" alt="Winter weather seal close-up - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-36 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold">Full perimeter winter weather seals</figcaption></figure>
+      <figure class="bg-cream rounded-2xl overflow-hidden border border-[#E8DFD3]"><img src="assets/images/cold-climate-hardware/smart-opener-battery-backup-installed.jpg" alt="Smart opener battery backup installed - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-36 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold">Smart Wi-Fi opener, battery backup installed</figcaption></figure>
     </div>
   </div>
 </section>
 
-<section class="areas">
-  <div class="wrap">
-    <h2>Serving Northern Nevada</h2>
-    <p class="sub">Reno to Tahoe, Carson to Fernley — if your door is here, so are we.</p>
-    <div class="chips">
-      <span class="chip">Reno</span><span class="chip">Sparks</span><span class="chip">Spanish Springs</span><span class="chip">Sun Valley</span><span class="chip">Carson City</span><span class="chip">Minden</span><span class="chip">Gardnerville</span><span class="chip">Fernley</span><span class="chip">Incline Village</span><span class="chip">Lake Tahoe (NV)</span><span class="chip">Dayton</span><span class="chip">Cold Springs</span>
-    </div>
+<!-- 4. Transparent Reference Pricing -->
+<section class="max-w-6xl mx-auto px-4 py-14">
+  <h2 class="text-3xl font-extrabold text-pine">Transparent reference pricing</h2>
+  <p class="text-[#6B5D52] mt-2 max-w-3xl">Real ranges, up front — no surprises. Your technician confirms the exact price at your home and you approve it before any work starts.</p>
+  <div class="grid md:grid-cols-3 gap-5 mt-8">
+    <article class="bg-white rounded-2xl border border-linewarm p-6 shadow-sm"><h3 class="font-bold text-lg">Spring &amp; Cable Repair</h3><p class="text-4xl font-extrabold text-cedar mt-3">$195–$385</p><p class="text-sm text-[#6B5D52] mt-2">High-cycle spring replacement, aircraft-grade cables, safety inspection and balance check included.</p></article>
+    <article class="bg-pine text-white rounded-2xl p-6 shadow-lg"><p class="text-xs font-extrabold tracking-widest text-amberwarm">MOST POPULAR BEFORE WINTER</p><h3 class="font-bold text-lg mt-1">Annual Cold-Weather Tune-Up</h3><p class="text-4xl font-extrabold text-amberwarm mt-3">$89–$129</p><p class="text-sm text-white/85 mt-2">Seal check, lubrication, spring tension, opener safety test and battery check — before the first storm.</p></article>
+    <article class="bg-white rounded-2xl border border-linewarm p-6 shadow-sm"><h3 class="font-bold text-lg">New R-16+ Insulated Doors</h3><p class="text-4xl font-extrabold text-cedar mt-3">$1,450+</p><p class="text-sm text-[#6B5D52] mt-2">Carriage house, rustic and modern styles in walnut, cedar-look, natural wood and matte black. Installed, sealed and hauled away.</p></article>
+  </div>
+  <p class="text-xs text-[#6B5D52] mt-4">Reference ranges for typical residential jobs in the Reno–Tahoe area. Final price depends on door size, parts and condition, and is always approved by you first.</p>
+</section>
+
+<!-- 5. Before & After Gallery -->
+<section class="bg-sand/60 border-y border-linewarm">
+  <div class="max-w-6xl mx-auto px-4 py-14">
+    <h2 class="text-3xl font-extrabold text-pine">Before &amp; after: real transformations</h2>
+    <p class="text-[#6B5D52] mt-2">Old, dented, non-insulated doors replaced with warm R-16+ carriage house, rustic and modern doors.</p>
+    <figure class="mt-8 bg-white rounded-2xl overflow-hidden border border-linewarm shadow-sm"><img src="assets/images/before-and-after/reno-before-after-carriage-composite.jpg" alt="Reno before/after composite hero - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-64 sm:h-80 object-cover"><figcaption class="px-5 py-3 font-bold">Featured: Reno carriage house — before &amp; after</figcaption></figure>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-6">
+    <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]">
+      <div class="grid grid-cols-2">
+        <figure><img src="assets/images/before-and-after/reno-carriage-house-r16-before.jpg" alt="Reno carriage house replacement - before - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#8A6A48] px-3 py-2">BEFORE</figcaption></figure>
+        <figure><img src="assets/images/before-and-after/reno-carriage-house-r16-after.jpg" alt="Reno carriage house replacement - after - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#234236] px-3 py-2">AFTER — R-16+</figcaption></figure>
+      </div>
+      <h3 class="font-bold px-4 pb-4 text-[#3B2F2A]">Reno carriage house replacement</h3>
+    </article>
+    <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]">
+      <div class="grid grid-cols-2">
+        <figure><img src="assets/images/before-and-after/sparks-rustic-door-before.jpg" alt="Sparks rustic door - before - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#8A6A48] px-3 py-2">BEFORE</figcaption></figure>
+        <figure><img src="assets/images/before-and-after/sparks-rustic-door-after.jpg" alt="Sparks rustic door - after - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#234236] px-3 py-2">AFTER — R-16+</figcaption></figure>
+      </div>
+      <h3 class="font-bold px-4 pb-4 text-[#3B2F2A]">Sparks rustic door</h3>
+    </article>
+    <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]">
+      <div class="grid grid-cols-2">
+        <figure><img src="assets/images/before-and-after/reno-modern-black-door-before.jpg" alt="Reno modern black door - before - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#8A6A48] px-3 py-2">BEFORE</figcaption></figure>
+        <figure><img src="assets/images/before-and-after/reno-modern-black-door-after.jpg" alt="Reno modern black door - after - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#234236] px-3 py-2">AFTER — R-16+</figcaption></figure>
+      </div>
+      <h3 class="font-bold px-4 pb-4 text-[#3B2F2A]">Reno modern black door</h3>
+    </article>
+    <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]">
+      <div class="grid grid-cols-2">
+        <figure><img src="assets/images/before-and-after/spanish-springs-walnut-door-before.jpg" alt="Spanish Springs walnut door - before - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#8A6A48] px-3 py-2">BEFORE</figcaption></figure>
+        <figure><img src="assets/images/before-and-after/spanish-springs-walnut-door-after.jpg" alt="Spanish Springs walnut door - after - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#234236] px-3 py-2">AFTER — R-16+</figcaption></figure>
+      </div>
+      <h3 class="font-bold px-4 pb-4 text-[#3B2F2A]">Spanish Springs walnut door</h3>
+    </article>
+    <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]">
+      <div class="grid grid-cols-2">
+        <figure><img src="assets/images/before-and-after/carson-city-carriage-door-before.jpg" alt="Carson City carriage door - before - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#8A6A48] px-3 py-2">BEFORE</figcaption></figure>
+        <figure><img src="assets/images/before-and-after/carson-city-carriage-door-after.jpg" alt="Carson City carriage door - after - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#234236] px-3 py-2">AFTER — R-16+</figcaption></figure>
+      </div>
+      <h3 class="font-bold px-4 pb-4 text-[#3B2F2A]">Carson City carriage door</h3>
+    </article>
+    <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]">
+      <div class="grid grid-cols-2">
+        <figure><img src="assets/images/before-and-after/reno-frosted-glass-door-before.jpg" alt="Reno frosted glass door - before - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#8A6A48] px-3 py-2">BEFORE</figcaption></figure>
+        <figure><img src="assets/images/before-and-after/reno-frosted-glass-door-after.jpg" alt="Reno frosted glass door - after - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#234236] px-3 py-2">AFTER — R-16+</figcaption></figure>
+      </div>
+      <h3 class="font-bold px-4 pb-4 text-[#3B2F2A]">Reno frosted glass door</h3>
+    </article>
+    <article class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]">
+      <div class="grid grid-cols-2">
+        <figure><img src="assets/images/before-and-after/truckee-meadows-cedar-door-before.jpg" alt="Truckee Meadows cedar door - before - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#8A6A48] px-3 py-2">BEFORE</figcaption></figure>
+        <figure><img src="assets/images/before-and-after/truckee-meadows-cedar-door-after.jpg" alt="Truckee Meadows cedar door - after - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 sm:h-56 object-cover"><figcaption class="text-xs font-bold tracking-wide text-[#234236] px-3 py-2">AFTER — R-16+</figcaption></figure>
+      </div>
+      <h3 class="font-bold px-4 pb-4 text-[#3B2F2A]">Truckee Meadows cedar door</h3>
+    </article></div>
   </div>
 </section>
 
-<section class="meadows">
-  <div class="wrap">
-    <h2>Serving the Truckee Meadows &amp; Washoe County</h2>
-    <p class="sub">Our home ground — the valley where the Truckee River runs from Tahoe down through Reno and Sparks.</p>
-    <p class="body">From Spanish Springs to Washoe Valley, South Reno to Sun Valley, most of our calls are answered <b>the same day</b>. High-desert weather is hard on garage doors here — cold mornings, hot afternoons and Washoe winds wear out springs, cables and openers faster than in milder places — so our partner technicians stock the common parts on the truck and finish most repairs in a single visit.</p>
-    <p class="body">You call one number and talk to us. We match you with a vetted, licensed local company in your part of the valley, they do the work at your home, and you sign the paperwork with them on site. That's how we serve the Truckee Meadows: <b>one call, a local company, an upfront price, a fixed door.</b></p>
+<!-- Golden Hour + Curb Appeal -->
+<section class="max-w-6xl mx-auto px-4 py-14">
+  <h2 class="text-3xl font-extrabold text-pine">Golden-hour doors &amp; Sierra curb appeal</h2>
+  <p class="text-[#6B5D52] mt-2 max-w-3xl">Mountain-modern, frosted glass and wood-look doors at dusk — the Truckee and Incline Village look, and homes across the Truckee Meadows.</p>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8"><figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/golden-hour-doors/truckee-mountain-modern-door-dusk.jpg" alt="Truckee mountain-modern at dusk - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-52 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Truckee mountain-modern at dusk</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/golden-hour-doors/incline-village-frosted-glass-door-evening.jpg" alt="Incline Village frosted glass evening - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-52 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Incline Village frosted glass evening</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/golden-hour-doors/truckee-walnut-insulated-door-sunset.jpg" alt="Truckee walnut door sunset - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-52 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Truckee walnut door sunset</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/golden-hour-doors/incline-village-matte-black-door-dusk.jpg" alt="Incline Village matte black dusk - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-52 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Incline Village matte black dusk</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/golden-hour-doors/tahoe-cedar-carriage-door-golden-hour.jpg" alt="Tahoe cedar carriage golden hour - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-52 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Tahoe cedar carriage golden hour</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/golden-hour-doors/truckee-wood-look-door-warm-lighting.jpg" alt="Truckee wood-look warm lighting - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-52 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Truckee wood-look warm lighting</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/golden-hour-doors/reno-mountain-modern-glass-door-sunset.jpg" alt="Reno mountain-modern glass sunset - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-52 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Reno mountain-modern glass sunset</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/golden-hour-doors/galena-creek-modern-door-dusk.jpg" alt="Galena Creek modern door dusk - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-52 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Galena Creek modern door dusk</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/golden-hour-doors/incline-village-rustic-modern-door-evening.jpg" alt="Incline Village rustic-modern evening - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-52 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Incline Village rustic-modern evening</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/golden-hour-doors/truckee-alpine-walnut-door-twilight.jpg" alt="Truckee alpine walnut twilight - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-52 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Truckee alpine walnut twilight</figcaption></figure></div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-5"><figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/reno-tahoe-curb-appeal/reno-home-sierra-nevada-garage-door.jpg" alt="Reno home Sierra Nevada backdrop - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Reno home Sierra Nevada backdrop</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/reno-tahoe-curb-appeal/sparks-home-pine-trees-insulated-door.jpg" alt="Sparks home pine trees - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Sparks home pine trees</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/reno-tahoe-curb-appeal/lake-tahoe-home-wood-garage-door.jpg" alt="Lake Tahoe home wood door - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Lake Tahoe home wood door</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/reno-tahoe-curb-appeal/reno-foothills-carriage-house-home.jpg" alt="Reno foothills carriage house - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Reno foothills carriage house</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/reno-tahoe-curb-appeal/truckee-snow-ready-driveway-door.jpg" alt="Truckee snow-ready driveway - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Truckee snow-ready driveway</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/reno-tahoe-curb-appeal/spanish-springs-desert-modern-door.jpg" alt="Spanish Springs desert modern - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Spanish Springs desert modern</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/reno-tahoe-curb-appeal/incline-village-luxury-garage-door-home.jpg" alt="Incline Village luxury home - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Incline Village luxury home</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/reno-tahoe-curb-appeal/carson-city-mountain-view-garage-door.jpg" alt="Carson City mountain view door - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-44 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Carson City mountain view door</figcaption></figure></div>
+</section>
+
+<!-- Local Trust -->
+<section class="bg-white border-y border-linewarm">
+  <div class="max-w-6xl mx-auto px-4 py-14">
+    <h2 class="text-3xl font-extrabold text-pine">Local trust, tidy work</h2>
+    <p class="text-[#6B5D52] mt-2 max-w-3xl">Clean finished inspections, friendly Reno service, and tidy workspaces — we leave your driveway and garage cleaner than we found them. Work is performed by local vetted partner companies.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 mt-8"><figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/local-trust-and-service/reno-garage-door-final-inspection-driveway.jpg" alt="Reno final inspection driveway - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-48 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Reno final inspection driveway</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/local-trust-and-service/reno-friendly-customer-service-garage.jpg" alt="Friendly local Reno customer service - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-48 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Friendly local Reno customer service</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/local-trust-and-service/northern-sierra-tidy-garage-workspace.jpg" alt="Tidy residential workspace - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-48 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Tidy residential workspace</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/local-trust-and-service/reno-technician-explains-opener-homeowner.jpg" alt="Technician explains opener - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-48 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Technician explains opener</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/local-trust-and-service/sparks-completed-door-homeowner-review.jpg" alt="Sparks completed door review - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-48 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Sparks completed door review</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/local-trust-and-service/reno-garage-door-safety-check-closeup.jpg" alt="Reno safety check close-up - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-48 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Reno safety check close-up</figcaption></figure>
+<figure class="bg-white rounded-2xl overflow-hidden shadow-sm border border-[#E8DFD3]"><img src="assets/images/local-trust-and-service/truckee-meadows-finished-install-evening.jpg" alt="Truckee Meadows finished install evening - Northern Sierra Garage Doors, Reno Tahoe Truckee Meadows" loading="lazy" class="w-full h-48 object-cover"><figcaption class="px-4 py-3 text-sm font-semibold text-[#3B2F2A]">Truckee Meadows finished install evening</figcaption></figure></div>
   </div>
 </section>
 
-<section class="reviews">
-  <div class="wrap">
-    <h2>Why Reno homeowners call us</h2>
-    <p class="sub">We're new in the valley and our review wall is being built the honest way — one real job at a time. After every completed job we invite the homeowner to review us on Google, and those reviews will live right here.</p>
-    <div class="grid">
-      <div class="card"><div class="stars">★★★★★</div><h3>Same-day, really</h3><p>Most Truckee Meadows calls are matched and serviced the same day — including weekends and evenings.</p></div>
-      <div class="card"><div class="stars">★★★★★</div><h3>Options, not surprises</h3><p>Essential, Premium or Premium Plus — your technician lays out the options and the exact price for each at your home, and you approve it before any work starts.</p></div>
-      <div class="card"><div class="stars">★★★★★</div><h3>Licensed local pros</h3><p>Every job is performed by a vetted local company that is licensed and insured — and you sign with them, at your home.</p></div>
-    </div>
+<!-- 6. Service Areas -->
+<section class="bg-pine text-white">
+  <div class="max-w-6xl mx-auto px-4 py-14">
+    <h2 class="text-3xl font-extrabold">Serving Reno, Tahoe &amp; the Truckee Meadows</h2>
+    <p class="text-white/85 mt-2 max-w-2xl">Hyper-local crews across Washoe County and the Tahoe basin — if you're on this list, we're your neighbors.</p>
+    <div class="flex flex-wrap gap-3 mt-7"><span class="bg-white/10 border border-white/25 rounded-full px-4 py-2 text-sm font-semibold">Reno</span><span class="bg-white/10 border border-white/25 rounded-full px-4 py-2 text-sm font-semibold">Sparks</span><span class="bg-white/10 border border-white/25 rounded-full px-4 py-2 text-sm font-semibold">Incline Village</span><span class="bg-white/10 border border-white/25 rounded-full px-4 py-2 text-sm font-semibold">Truckee</span><span class="bg-white/10 border border-white/25 rounded-full px-4 py-2 text-sm font-semibold">South Lake Tahoe</span><span class="bg-white/10 border border-white/25 rounded-full px-4 py-2 text-sm font-semibold">Washoe Valley</span><span class="bg-white/10 border border-white/25 rounded-full px-4 py-2 text-sm font-semibold">Carson City</span></div>
+    <a href="tel:+17752418208" class="inline-block mt-8 bg-cedar text-white font-extrabold rounded-xl px-7 py-4 text-lg">Call Your Reno Neighbors — (775) 241-8208</a>
   </div>
 </section>
 
-<section>
-  <div class="wrap">
-    <h2>Recent work &amp; the truck you'll see</h2>
-    <p class="sub">New doors, fresh springs and quiet openers across the Truckee Meadows and Tahoe. When our truck pulls up, this is what it looks like.</p>
-    <div class="gallery-grid">
-      <figure><img src="img/truck-tahoe.jpg" alt="Northern Sierra Garage Doors service truck in front of a Lake Tahoe home"><figcaption>Our service truck — Lake Tahoe<span>White Silverado, fully stocked with springs, cables and openers.</span></figcaption></figure>
-      <figure><img src="img/door-modern-glass.jpg" alt="New modern glass garage door installed on a mountain home"><figcaption>New door installation<span>Modern glass and aluminum door on a mountain home.</span></figcaption></figure>
-      <figure><img src="img/spring-new.jpg" alt="Brand-new torsion spring system installed above a garage door"><figcaption>Spring replacement<span>A fresh torsion spring system, balanced and safety-checked.</span></figcaption></figure>
-      <figure><img src="img/opener-install.jpg" alt="New belt-drive garage door opener installed in a clean garage"><figcaption>Opener installation<span>Quiet belt-drive opener with LED light, installed and programmed.</span></figcaption></figure>
-    </div>
-  </div>
-</section>
-
-<section class="faq">
-  <div class="wrap">
-    <h2>Questions, answered</h2>
-    <p class="sub">The things Reno and Sparks homeowners ask us most.</p>
-    <details><summary>How fast can you get here?</summary><p>Same day in most of the Truckee Meadows and Washoe County — Reno, Sparks, Spanish Springs, Sun Valley and Washoe Valley — and 7 days a week for emergencies like a door that won't open or won't close.</p></details>
-    <details><summary>Who actually does the work?</summary><p>A local, licensed and insured garage door company we partner with. Northern Sierra Garage Doors takes your call and matches you; the partner company's technician performs the work at your home, and you sign the paperwork with them on site.</p></details>
-    <details><summary>How much will it cost?</summary><p>At your home, your technician shows you three options — Essential, Premium and Premium Plus — with the exact price for each, before any work begins. You pick the level that fits your home and your budget, and nothing is done until you approve it. The quote itself is free.</p></details>
-    <details><summary>Is the quote really free?</summary><p>Yes. Calling us and getting matched is free, and the on-site quote is confirmed before work starts. If you decide not to go ahead, you don't owe us anything for the referral.</p></details>
-    <details><summary>Is the work guaranteed?</summary><p>Workmanship and parts are warranted by the partner company that performs your job — ask your technician on site and they'll put their warranty terms on your paperwork.</p></details>
-    <details><summary>Do you repair gates too?</summary><p>Yes — driveway gates that won't open, won't close, or drag: motors, hinges and tracks serviced across the Reno–Tahoe area.</p></details>
-    <details><summary>What areas do you cover?</summary><p>Reno, Sparks, Spanish Springs, Sun Valley, Carson City, Minden, Gardnerville, Fernley, Dayton, Cold Springs, Washoe Valley, Incline Village and the Nevada side of Lake Tahoe.</p></details>
-  </div>
-</section>
-
-<section id="quote">
-  <div class="wrap">
-    <h2>Service intake — get your free quote</h2>
-    <p class="sub">Two minutes. The more you tell us here, the faster the technician arrives with the right parts. We'll call you back fast — usually the same day.</p>
-    <form action="https://formsubmit.co/northernsierragaragedoors@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="New service intake — Northern Sierra Garage Doors">
-      <input type="hidden" name="_next" value="https://northernsierragaragedoors.com/thanks.html">
-      <input type="hidden" name="_captcha" value="true">
-      <div><label>Your name *<input type="text" name="name" required autocomplete="name"></label></div>
-      <div><label>Your phone *<input type="tel" name="phone" required autocomplete="tel"></label></div>
-      <div><label>Email (optional)<input type="email" name="email" autocomplete="email"></label></div>
-      <div><label>Service address *<input type="text" name="address" required autocomplete="street-address" placeholder="Street address"></label></div>
-      <div><label>City *<input type="text" name="city" required autocomplete="address-level2" placeholder="Reno, Sparks, Carson City…"></label></div>
-      <div><label>Type of home *
-        <select name="home_type" required>
-          <option value="">Choose…</option>
-          <option>Single-story house</option>
-          <option>Two-story house</option>
-          <option>Condo</option>
-          <option>Townhouse</option>
-          <option>Other</option>
-        </select></label></div>
-      <div><label>Garage size
-        <select name="garage_size">
-          <option value="">Choose…</option>
-          <option>1-car garage</option>
-          <option>2-car garage</option>
-          <option>3+ car garage</option>
-          <option>Driveway gate only</option>
-        </select></label></div>
-      <div><label>What do you need? *
-        <select name="service" required>
-          <option value="">Choose a service…</option>
-          <option>Broken spring</option>
-          <option>New door installation</option>
-          <option>Door off track</option>
-          <option>Opener repair / install</option>
-          <option>Cable repair</option>
-          <option>Gate repair</option>
-          <option>Emergency — door won't open or close</option>
-          <option>Something else</option>
-        </select></label></div>
-      <div><label>Spring setup (if you know it)
-        <select name="spring_setup">
-          <option value="">Choose…</option>
-          <option>Single spring</option>
-          <option>Double spring</option>
-          <option>Not sure</option>
-        </select></label></div>
-      <div><label>Where is the door right now?
-        <select name="door_position">
-          <option value="">Choose…</option>
-          <option>Closed — won't open</option>
-          <option>Open — won't close</option>
-          <option>Stuck halfway</option>
-          <option>Crooked / off track</option>
-          <option>Moves fine — other problem</option>
-        </select></label></div>
-      <div><label>How urgent is it? *
-        <select name="urgency" required>
-          <option value="">Choose…</option>
-          <option>Emergency — need someone today</option>
-          <option>This week is fine</option>
-          <option>Just a quote for now</option>
-        </select></label></div>
-      <div><label>Best time to reach you<input type="text" name="best_time" placeholder="e.g. Weekday mornings, after 5pm"></label></div>
-      <div><label>Anything else the technician should know?<textarea name="message" placeholder="e.g. Loud bang this morning, car stuck inside, gate code 1234"></textarea></label></div>
-      <button class="submit" type="submit">Send My Intake — Free Quote</button>
-    </form>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <p class="disc"><b>Northern Sierra Garage Doors</b> is a marketing and lead-generation service. Work is performed by our local vetted partner companies, which are licensed and insured. Your partner company's technician confirms your exact quote on site before work begins.</p>
-    <p style="margin-top:14px">© 2026 Northern Sierra Garage Doors · Reno, Nevada &nbsp;·&nbsp; <a href="terms.html" style="text-decoration:underline">Terms &amp; Conditions</a> &nbsp;·&nbsp; <a href="privacy.html" style="text-decoration:underline">Privacy Policy</a></p>
-    <p style="margin-top:8px;font-size:.78rem">Hero photo: Lake Tahoe, Nevada side. (CC BY 2.0)</p>
-  </div>
+<footer class="max-w-6xl mx-auto px-4 py-10 text-sm text-[#6B5D52]">
+  <p class="font-bold text-bark text-base">Northern Sierra Garage Doors</p>
+  <p class="mt-2">24/7 emergency service · Reno, Sparks, Incline Village, Truckee, South Lake Tahoe, Washoe Valley &amp; Carson City · <a class="font-bold text-pine" href="tel:+17752418208">(775) 241-8208</a></p>
+  <p class="mt-2">Work is performed by local vetted partner companies. Reference pricing is a guide; your exact price is presented and approved before work begins.</p>
+  <p class="mt-3"><a class="underline" href="terms.html">Terms</a> · <a class="underline" href="privacy.html">Privacy</a></p>
 </footer>
 
-<a class="sticky-call" href="tel:+17752418208">📞 Tap to Call — Free Quote</a>
-
+<!-- Mobile sticky call button -->
+<a href="tel:+17752418208" class="sm:hidden fixed bottom-0 left-0 right-0 z-50 bg-cedar text-white text-center font-extrabold text-lg py-4 shadow-2xl">📞 Call Now — (775) 241-8208</a>
 </body>
 </html>
